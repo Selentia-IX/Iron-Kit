@@ -1,4 +1,4 @@
-<p align="center"><img src="favicon.svg" width="96" alt="Iron Kit logo"></p>
+<p align="left"><img src="favicon.svg" width="96" alt="Iron Kit logo"></p>
 
 # Iron-Kit
 
